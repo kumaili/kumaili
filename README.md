@@ -1,6 +1,6 @@
 # Syed Ali Komail Raza
 
-Microbial ecologist turned data builder. My PhD (FSU Jena / Max Planck Institute for Chemical Ecology, submitted 2026) was on how leaf microbial communities respond to place, soil and climate. Much of the work was making messy sequencing data from more than 1,000 plants and several published studies reliable and comparable. I now build data pipelines and software, mostly by directing AI coding agents and testing what they produce.
+Microbial ecologist turned data builder. My PhD (FSU Jena / Max Planck Institute for Chemical Ecology, submitted 2026) was on how leaf microbial communities respond to place, soil and climate. Much of the work was making messy sequencing data from more than 1,000 plants and several published studies reliable and comparable. I now build data pipelines and software.
 
 **Interested in:** alternative feed (algae, microbial protein), natural carbon capture, and why some systems are resilient while others break.
 
